@@ -1,37 +1,21 @@
-# hi, i'm sonu 👋
+# Sonu (dotpy69)
 
-**AI Builder & Designer** — building at the intersection of **Web3, AI, and design.**
-Python-first. I like things that *look* good and *actually* work.
+AI builder and designer working across Web3, AI and design. Python first. I like things that look good and actually work.
 
-`🌐 Web3` · `🤖 AI tools` · `🎨 UI/UX + motion` · `🐍 Python`
+## Currently building
 
----
+- **[LaunchPay](https://github.com/sonu9699/launchpay)**: private KOL payouts for Solana token launches, routed through MultiHopper. Non-custodial, creators submit wallet and post, teams approve, one routed payment, proof pack at the end. Live: [launchpay.onrender.com](https://launchpay.onrender.com)
+- **[ReelPull](https://reelpull.in)**: fast, clean Instagram reel and video downloader.
+- **[MultiHopper Security Findings](https://github.com/sonu9699/multihopper-security-findings)**: authorized security research on a Solana agentic transfer API. Placed 4th of 135 in MultiHopper's Break It Before Users Do bounty.
 
-### 🚀 What I'm building
+## Toolbox
 
-- **[ReelPull](https://reelpull.in)** — a fast, clean Instagram reel & video downloader
-- **[MultiHopper Security Findings](https://github.com/sonu9699/multihopper-security-findings)** — authorized security research on a Solana agentic-transfer API
----
+`Python` · `JavaScript / TypeScript` · `Solana / Web3` · `n8n` · `After Effects` · `Figma` · `AI agents`
 
-### 🛠️ Toolbox
+## Right now
 
-`Python` · `JavaScript / TypeScript` · `Solana / Web3` · `n8n` · `After Effects` · `Figma` · `LLMs & AI agents`
+Shipping in Web3, hunting bounties, and learning something new every day. Currently building for the MultiHopper Build and Route challenge.
 
----
+## Contact
 
-### 🌱 Right now
-
-Shipping in Web3, hunting bounties, and learning something new every day.
-
----
-
-### 📬 Say hi
-
-[![X / Twitter](https://img.shields.io/badge/X-@sonu__eth__sol-000000?style=flat&logo=x&logoColor=white)]([https://x.com/sonu_eth_sol](https://x.com/Dotpy69))
-
-<!-- optional live stats — clean, no clutter -->
-<sub>
-
-![sonu's GitHub stats](https://github-readme-stats.vercel.app/api?username=sonu9699&show_icons=true&hide_border=true&theme=transparent)
-
-</sub>
+X: [@Dotpy69](https://x.com/Dotpy69)
